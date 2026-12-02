@@ -381,5 +381,7 @@
 <rect class="c" x="850" y="120" width="13" height="13" rx="2.5" fill="#7d8590" fill-opacity=".14" style="animation-delay:3.531s"><title>0 on Nov 28</title></rect>
 <rect class="c" x="866" y="24" width="13" height="13" rx="2.5" fill="#7d8590" fill-opacity=".14" style="animation-delay:3.380s"><title>0 on Nov 29</title></rect>
 <rect class="c" x="866" y="40" width="13" height="13" rx="2.5" fill="#7d8590" fill-opacity=".14" style="animation-delay:3.416s"><title>0 on Nov 30</title></rect>
+<rect class="c" x="866" y="56" width="13" height="13" rx="2.5" fill="#7d8590" fill-opacity=".14" style="animation-delay:3.452s"><title>0 on Dec 1</title></rect>
+<rect class="c" x="866" y="72" width="13" height="13" rx="2.5" fill="#7d8590" fill-opacity=".14" style="animation-delay:3.488s"><title>0 on Dec 2</title></rect>
 <text class="total" x="34" y="152"><tspan fill="#26a641">1,955</tspan> contributions in the last year</text>
 </svg>
