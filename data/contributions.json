@@ -1,12 +1,12 @@
 {
  "user": "akashhalo09",
  "stats": {
-  "total": 1958,
-  "active_days": 211,
+  "total": 1961,
+  "active_days": 212,
   "current_streak": {
-   "days": 0,
-   "start": null,
-   "end": null
+   "days": 1,
+   "start": "2026-12-07",
+   "end": "2026-12-07"
   },
   "longest_streak": {
    "days": 10,
@@ -30,7 +30,7 @@
    "2026-09": 94,
    "2026-10": 126,
    "2026-11": 70,
-   "2026-12": 8
+   "2026-12": 11
   }
  },
  "days": [
@@ -1858,6 +1858,11 @@
    "date": "2026-12-06",
    "level": 0,
    "count": 0
+  },
+  {
+   "date": "2026-12-07",
+   "level": 1,
+   "count": 3
   }
  ]
 }
