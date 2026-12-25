@@ -4,9 +4,9 @@
   "total": 1937,
   "active_days": 207,
   "current_streak": {
-   "days": 2,
-   "start": "2026-12-22",
-   "end": "2026-12-23"
+   "days": 0,
+   "start": null,
+   "end": null
   },
   "longest_streak": {
    "days": 10,
@@ -1876,6 +1876,11 @@
   },
   {
    "date": "2026-12-24",
+   "level": 0,
+   "count": 0
+  },
+  {
+   "date": "2026-12-25",
    "level": 0,
    "count": 0
   }
